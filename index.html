@@ -559,6 +559,39 @@ dd {
   width: 100%;
 }
 
+.security-notice {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr);
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255, 190, 77, 0.42);
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.security-notice-icon {
+  color: var(--amber);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.security-notice strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--paper);
+}
+
+.security-notice p {
+  margin: 0 0 0.45rem;
+}
+
+.security-notice a {
+  color: var(--mint);
+  font-weight: 800;
+}
+
 .updates-section {
   padding-top: 1rem;
 }
@@ -984,6 +1017,24 @@ textarea:focus {
               <dd data-build-size>Waiting for upload</dd>
             </div>
           </dl>
+          <div class="security-notice" role="note" aria-label="Windows security notice">
+            <span class="security-notice-icon" aria-hidden="true">&#9888;</span>
+            <div>
+              <strong>Windows security notice</strong>
+              <p>
+                This indie build is not code-signed yet. If Smart App Control
+                blocks it, temporarily turn Smart App Control off in Windows
+                Security &gt; App &amp; browser control to play. Only run the copy
+                from this official Google Drive folder, then turn protection
+                back on afterward.
+              </p>
+              <a
+                href="https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions"
+                target="_blank"
+                rel="noopener"
+              >Microsoft Smart App Control help</a>
+            </div>
+          </div>
           <a class="button primary disabled" data-download-link href="#" aria-disabled="true" target="_blank" rel="noopener">
             <span aria-hidden="true">&#10515;</span>
             Build coming soon
